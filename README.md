@@ -33,8 +33,8 @@ In this paper-cut RPG, you can start chopping wood, look up a recipe and explore
       Open-world RPG · <a href="https://www.youtube.com/watch?v=V4oMUtdqEQc">Watch the devlog</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Self-Learning-AI/Self-Learning-AI/raw/refs/heads/main/media/sekapocalypse-intro.mp4"><img width="100%" src="media/sekapocalypse-intro.webp" alt="Animated Sekapocalypse opening sequence with villagers and a zombie horde under a full moon"><br><strong>Sekapocalypse</strong></a><br>
-      Java and libGDX · <a href="https://github.com/Self-Learning-AI/Self-Learning-AI/raw/refs/heads/main/media/sekapocalypse-intro.mp4">Intro with sound (MP4, 17s)</a>
+      <a href="https://daijogames.com/#sekapocalypse"><img width="100%" src="media/sekapocalypse-intro.webp" alt="Animated Sekapocalypse opening sequence with villagers and a zombie horde under a full moon"><br><strong>Sekapocalypse</strong></a><br>
+      <a href="https://daijogames.com/#sekapocalypse">Watch the intro (17s)</a> · <a href="https://github.com/Self-Learning-AI/Self-Learning-AI/raw/refs/heads/main/media/sekapocalypse-intro.mp4">Download MP4</a>
     </td>
   </tr>
 </table>
